@@ -22,9 +22,12 @@ h2{
 }
 </style>
 </head>
-<body ></body>
+<body >
 <h1>Hello I am Wilson</h1>
-<p >Welcome to my portfolio</p>
+<p id="welcome">Welcome to my portfolio</p>
+<button onclick="sayHello()">Say Hello</button>
+<br>
+<button onclick="countClicks">click me to count <span id="count">0</span></button>
 <h2>ABOUT ME</h2>
 <P>My name is Wilson Muiruri</P>
 <p>I love playing football</p>
@@ -68,4 +71,18 @@ h2{
 </table>
 <h2 style="color: green;">THANK YOU</h2>
 <p style="color: black ;">Thank you for visiting my website</p>
+<script>
+let clicks=0;
+function sayHello(){
+alert("hello welcome to wilsons portfolio")
+}
+function changeWelcome(){
+document.getElementById("welcome").innerHTML="thank you for visiting wilson the future greatest footballer"
+}
+function countClicks(){
+clicks = clicks+1;
+document.getElementById("count").innerHTML=clicks;
+}
+</script>
+</body>
 </html>
