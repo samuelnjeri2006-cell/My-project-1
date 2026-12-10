@@ -20,6 +20,46 @@ h2{
     font-size: 32px;
     text-decoration: underline;
 }
+.card{
+background-color: white;
+max-width: 600px;
+margin: 20px auto;
+padding: 20px;
+border-radius: 15px;
+}
+button{
+   background-color: blue;
+   color: white;
+   border: none;
+   padding: 12px 20px;
+   font-size: 16px;
+   border-radius: 8px;
+   margin: 8px;
+   cursor: pointer;
+}
+img{
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid white;
+    margin: 5px  0 15px 0;
+}
+table{
+    background-color: white;
+    margin: 15px auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 600px;
+}
+th,td{
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+th{
+    background-color: aliceblue;
+    color: blue;
+}
 </style>
 </head>
 <body >
@@ -27,10 +67,15 @@ h2{
 <p id="welcome">Welcome to my portfolio</p>
 <button onclick="sayHello()">Say Hello</button>
 <br>
-<button onclick="countClicks">click me to count <span id="count">0</span></button>
+<button onclick="controlButton()">Control Button</button>
+<br>
+<button onclick="countClicks()">click me to count <span id="count">0</span></button>
+<div class="card">
 <h2>ABOUT ME</h2>
 <P>My name is Wilson Muiruri</P>
 <p>I love playing football</p>
+</div>
+<div class="card">
 <h2>MY SKILLS</h2>
 <P>I can play football</P>
 <img src="images/football.jpeg">
@@ -38,9 +83,13 @@ h2{
 <img src="images/swimming">
 <p>Im good at riding bicyles</p>
 <img src="images/bicycle.jpeg">
+</div>
+<div class="card">
 <h2>MY DREAM</h2>
 <P>My dream is being a famous footballer</P>
 <p>My other dream is being a poliseman</p>
+</div>
+<div class="card">
 <h2>What I am learning</h2>
 <table>
 <tr>
@@ -69,6 +118,7 @@ h2{
 <td>Being a poliseman</td>
 </tr>
 </table>
+</div>
 <h2 style="color: green;">THANK YOU</h2>
 <p style="color: black ;">Thank you for visiting my website</p>
 <script>
@@ -76,7 +126,7 @@ let clicks=0;
 function sayHello(){
 alert("hello welcome to wilsons portfolio")
 }
-function changeWelcome(){
+function controlButton(){
 document.getElementById("welcome").innerHTML="thank you for visiting wilson the future greatest footballer"
 }
 function countClicks(){
