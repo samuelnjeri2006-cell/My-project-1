@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My country kenya</title><style>
+body{
+    background-color: lightblue;
+    font-family: 'Times New Roman';
+    text-align: center;
+}
+h1{
+    color: blue;
+    font-family: Arial;
+    font-size: 45px;
+    text-decoration: underline;
+}
+h2{
+    color: green;
+    font-family: Arial;
+    font-size: 32px;
+    text-decoration: underline;
+}
+.card{
+background-color: white;
+max-width: 600px;
+margin: 20px auto;
+padding: 20px;
+border-radius: 15px;
+}
+button{
+   background-color: blue;
+   color: white;
+   border: none;
+   padding: 12px 20px;
+   font-size: 16px;
+   border-radius: 8px;
+   margin: 8px;
+   cursor: pointer;
+}
+img{
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid white;
+    margin: 5px  0 15px 0;
+}
+table{
+    background-color: white;
+    margin: 15px auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 600px;
+}
+th,td{
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+th{
+    background-color: aliceblue;
+    color: blue;
+}
+ul,ol{
+    text-align: left;
+    display: inline-block;
+}
+li{
+    margin: 5px 0;
+    font-size: 18px;
+}
+form{
+text-align: left;
+max-width: 400px;
+margin: 0 auto;
+}
+label{
+display: block;
+font-weight: bold;
+margin-top: 15px;
+margin-bottom: 5px;
+color: blue;
+}
+input, select{
+    width: 100%;
+    padding: 10px;
+    font-size:15px;
+    border: 2px solid lightblue;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+input:focus, select:focus{
+border-color :blue ;
+outline: none;
+}
+</style>
+
+</head>
+<body>
+<a href="My portfolio.html"><button>Back to my portfolio</button></a>
+<h1>MY COUNTRY IS KENYA</h1>
+<P>The capital city is Nairobi</P>
+<div class="card">
+<h2>Map of kenya</h2>
+<img src="images/map.jpg">
+</div>
+<div class="card">
+<h2>Our leaders</h2>
+<ol>
+<li>President</li>
+<li>Govenor</li>
+<li>Senetor</li>
+<li>MPs</li>
+<li>MCAs</li>
+</ol>
+</div>
+<div class="card">
+<H2>Flag of kenya</H2>
+<img src="images/flag.jpeg">
+<ul>
+<li>Black</li>
+<li>White</li>
+<li>Red</li>
+<li>Green</li>
+</ul>
+</div>
+<div class="card">
+<H2>Things I love about Kenya</H2>
+<ul>
+<li>The beautiful natural rivers</li>
+<li>The beautiful savanah forest</li>
+<li>The wonderfull climate</li>
+</ul>
+</div>
+<div class="card">
+<h2>Tell me about your county</h2>
+<p>Friends please fill this form</p>
+<form onsubmit="showAnswer(); return false;">
+<label for="name">Your name</label>
+<input type="text" id="name" placeholder="eg wilson" required>
+<label for="county">Which couty are you from?</label>
+<select id="county" required>
+<option value="">Choose your county</option>
+<option>Nairobi</option>
+<option>Kajiodo</option>
+<option>Kiambu</option>
+<option>Mombasa</option>
+<option>Muranga</option>
+<option>From other county</option>
+</select>
+<label for="govenor">Name your govenor</label>
+<input type="text" id="govenor" placeholder="eg Joseph Olelenku" required>
+<br><br>
+<button type="submit">Send my answer</button>
+</form>
+<p id="message"></p>
+</div>
+<script>
+function showAnswer(){
+let name=document.getElementById("name").value;
+let county=document.getElementById("county").value;
+let govenor=document.getElementById("governor").value;
+document.getElementById("message").innerHTML=
+"Thank you"+ name +"you are from" + county + "and your govenor is" + govenor + ".";
+}
+</script>
+</body>
+</html>
